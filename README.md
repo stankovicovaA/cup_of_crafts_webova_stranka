@@ -1,26 +1,48 @@
-# Moje portfólio — začiatok 👋
+# CUP of CRAFTS
 
-Vitaj! Toto je tvoj štartový projekt pre predmet **Návrh a tvorba webových stránok**. Máš tu pripravené všetko, čo potrebuješ — nič neinštaluješ.
+Webová prezentácia **CUP of CRAFTS**, kreatívnej kaviarne, ktorá spája kávu, voľné tvorenie, skupinové aktivity a workshopy s lektorom.
 
-## Ako začať
+Projekt vznikol ako web na študijné účely pre predmet Návrh a tvorba webových stránok.
 
-1. **Spusti si prostredie.** Ak čítaš toto priamo na GitHube, klikni zelené tlačidlo **`< > Code`** → záložka **Codespaces** → **Create codespace on main**. Po chvíli sa otvorí VS Code v prehliadači.
-2. **Otvor AI asistenta.** Vpravo klikni na ikonu **Copilot Chat** — sem budeš písať, čo chceš vytvoriť.
-3. **Pozri si svoj web.** Klikni pravým tlačidlom na súbor `index.html` → **Show Preview** (alebo *Open with Live Preview*). Otvorí sa živý náhľad, ktorý sa sám obnovuje.
-4. **Postupuj podľa predmetu** — začni **Blokom 6**.
+## O stránke
 
-## Čo tu nájdeš
+CUP of CRAFTS ponúka návštevníkom miesto, kde si môžu oddýchnuť pri káve a vytvoriť si vlastný produkt. Web predstavuje ponuku kaviarne, možnosti tvorenia, pripravované workshopy, cenník, kontakt a rezervačný formulár.
 
-| Súbor / priečinok | Na čo je |
-| ----------------- | -------- |
-| `index.html` | Tvoja hlavná stránka — jej **obsah** (zatiaľ len úvodná — čoskoro ju nahradíš svojím portfóliom). |
-| `styles.css` | **Vzhľad** stránky — farby, písmo, rozloženie (vrstva CSS). |
-| `docs/` | Sem sa uloží tvoj **style guide** (dizajnová referencia z Bloku 6) a neskôr tvoj **design brief** (`zadanie-webu.md`, Blok 11). |
-| `img/` | Sem si budeš dávať **obrázky a fotky** (napr. do portfólia v Bloku 7). |
-| `.gitignore` | Hovorí gitu, čo sa **nikdy** nesmie zverejniť — napríklad súbor `.env` s tajnými kľúčmi. |
+## Podstránky
 
-> **Poznámka:** Nemusíš rozumieť každému súboru. Dôležité je vedieť, že **`index.html` je tvoja stránka** a **do `img/` patria obrázky**. Zvyšok za teba spraví AI.
+| Súbor | Obsah |
+| --- | --- |
+| `index.html` | Úvod, predstavenie kreatívnej kaviarne, hlavné služby a odkazy na podstránky. |
+| `tvorenie.html` | Voľné aj skupinové tvorenie, postup návštevy a cenník. |
+| `workshopy.html` | Ponuka workshopov, harmonogram a fotogaléria. |
+| `kaviaren.html` | Ponuka nápojov, občerstvenia a cenník kaviarne. |
+| `kontakt.html` | Kontaktné údaje, mapa, otváracie hodiny a formulár na rezerváciu. |
 
-## Dôležité o bezpečnosti
+## Technické riešenie
 
-Tento projekt bude časom **verejný** (aby si web mohol dať online). Preto sem **nikdy nedávaj skutočné heslá ani platobné kľúče**. V kurze používame len bezcenné cvičné kľúče — viac v znalostnej báze *Bezpečnosť kľúčov*.
+- HTML5 – obsah a štruktúra stránok
+- CSS – vizuálny štýl, rozloženie a responzívne zobrazenie
+- JavaScript – mobilná navigácia, vyhľadávanie a kontrola rezervačného formulára
+- Obrázky a grafiky – priečinok `img/`
+- Projektová dokumentácia – priečinok `docs/`
+
+Web je statický a nevyžaduje inštaláciu závislostí ani build procesu. Rezervačný formulár overí zadané údaje a následne údaje predvyplní do e-mailovej správy pre adresu `cupofcrafts@gmail.com`.
+
+## Spustenie
+
+Najjednoduchšie je spustiť súbor `index.html` priamo v prehliadači. Pre lokálny webový server môžeš v priečinku projektu použiť:
+
+```bash
+python3 -m http.server 8000
+```
+
+Následne otvor `http://localhost:8000`.
+
+## Responzívnosť a prístupnosť
+
+Stránky sú pripravené pre počítače, tablety aj mobilné zariadenia. Navigácia, formulárové polia, tlačidlá a stavové správy sú doplnené o základné prvky dostupnosti, vrátane popisov prvkov, viditeľného fokusu a označenia aktuálnej navigácie.
+
+## Dokumentácia
+
+- `docs/zadanie-webu.md` – cieľ, publikum, požiadavky a obsah stránok
+- `docs/style-guide.md` – farby, typografia, komponenty a responzívne správanie
